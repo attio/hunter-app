@@ -1,0 +1,17 @@
+node_modules
+.attio
+
+# editor
+.DS_Store
+
+# build
+graphql.d.ts
+dist/
+lib/
+tsconfig.tsbuildinfo
+
+# claude code local overrides
+.claude/settings.local.json
+
+.env
+.env.local
