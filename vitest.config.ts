@@ -4,8 +4,8 @@ export default defineConfig({
     test: {
         include: ["src/**/*.test.ts"],
         environment: "node",
-        // Apps may legitimately ship without unit tests yet (see AGENTS.md: test
-        // "where appropriate"). Don't fail CI just because no tests exist.
+        // Apps may legitimately ship without unit tests yet. Don't fail CI just because
+        // no tests exist.
         passWithNoTests: true,
         server: {
             deps: {

@@ -49,4 +49,4 @@ pnpm run lint     # lint
 pnpm run test     # run tests
 ```
 
-See `AGENTS.md` for architecture and coding guidelines.
+See `AGENTS.md` for the decisions and vendor quirks to know before changing the code.
